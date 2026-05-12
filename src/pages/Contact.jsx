@@ -9,11 +9,11 @@ import SocialLinks from '../components/SocialLinks';
 
 const Contact = () => {
   const formRef = useRef(null);
-  const [form, setForm] = useState({ name: '', email: '', message: ''});
+  const [form, setForm] = useState({ name: '', email: '', message: '' });
   const [isLoading, setIsLoading] = useState(false);
   const [currentAnimation, setCurrentAnimation] = useState('idle')
 
-  const {alert, showAlert, hideAlert} = useAlert();
+  const { alert, showAlert, hideAlert } = useAlert();
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value })
@@ -33,35 +33,38 @@ const Contact = () => {
         to_name: "Aditya",
         from_email: form.email,
         to_email: 'adityachitransh18@gmail.com',
-        message: form.message   
+        message: form.message
       },
       import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
-      ).then(() => {
+    ).then(() => {
       setIsLoading(false);
-      showAlert({show: true, text: 'Message sent successfully', type: 'success'})
+      showAlert({ show: true, text: 'Message sent successfully', type: 'success' })
 
       setTimeout(() => {
         hideAlert();
-        setForm({ name: '', email: '', message: ''});
+        setForm({ name: '', email: '', message: '' });
         setCurrentAnimation('idle')
       }, 3000)
-      
+
     }).catch((error) => {
       setIsLoading(false);
       setCurrentAnimation('idle')
       console.log(error);
-      showAlert({show: true, text: 'I didn\'t receive your message', type: 'danger'})
+      showAlert({ show: true, text: 'I didn\'t receive your message', type: 'danger' })
     })
   };
 
   return (
     <section className="pt-16 sm:pt-20 md:pt-24 min-h-screen bg-gradient-to-b from-gray-50 to-gray-200">
-      {alert.show && <Alert {...alert}/>}
+      {alert.show && <Alert {...alert} />}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8 md:gap-10">
         {/* Left: Form and heading */}
         <div className="w-full lg:w-1/2">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-sans mb-6 sm:mb-8">Get in Touch</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-sans mb-6 sm:mb-8">Open to Work — Say Hello</h1>
           <form className="w-full max-w-xl flex flex-col gap-5 sm:gap-6 md:gap-7" onSubmit={handleSubmit} autoComplete="off">
+            <p className="text-gray-600 mb-2 text-sm sm:text-base">
+              I'm actively looking for SDE and AI Engineer roles for 2026. Feel free to reach out via this page or my socials.
+            </p>
             <label className="text-black-500 font-semibold">
               Name
               <input
@@ -99,7 +102,7 @@ const Contact = () => {
                 autoComplete="off"
                 rows={3}
                 className="w-full rounded-lg bg-gray-100 border-none py-2 sm:py-3 px-3 sm:px-4 mt-2 text-gray-700 placeholder-gray-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm sm:text-base"
-                placeholder="Let me know how I can help you!"
+                placeholder="Tell me about the role or opportunity..."
                 required
                 value={form.message}
                 onChange={handleChange}
@@ -133,9 +136,9 @@ const Contact = () => {
             }}
           >
             <directionalLight intensity={2.5} position={[0, 0, 1]} />
-            <ambientLight intensity={0.5}/>
+            <ambientLight intensity={0.5} />
             <Suspense fallback={<Loader />}>
-              <Fox 
+              <Fox
                 currentAnimation={currentAnimation}
                 position={[0.5, 0.2, 0]}
                 rotation={[12.6, -0.7, 0]}
@@ -147,8 +150,8 @@ const Contact = () => {
       </div>
       <SocialLinks className="justify-center" />
       <div className="mt-2 text-center font-poppins text-xs sm:text-sm px-4">
-      📧 adityachitransh18@gmail <br/>
-      Copyright © 2025 Aditya Chitransh. All rights reserved.
+        📧 adityachitransh18@gmail.com <br />
+        Copyright © 2026 Aditya Chitransh. All rights reserved.
       </div>
     </section>
   )

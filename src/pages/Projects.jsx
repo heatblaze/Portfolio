@@ -25,7 +25,7 @@ const Projects = () => {
         </span>
       </h1>
       <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8 mt-3 sm:mt-4">
-        I've embarked on numerous projects throughout the years, but these are the ones I hold closest to my heart. Many of them are open-source, so if you come across something that piques your interest, feel free to explore the codebase and contribute your ideas for further enhancements. Your collaboration is highly valued!
+        6 projects across AI, full-stack, and cybersecurity — all open source. Built to solve real problems, not just to learn the stack.
       </p>
       {/* Responsive two-column grid */}
       <div className="mt-8 sm:mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 sm:gap-x-12 md:gap-x-16 gap-y-8 sm:gap-y-12 md:gap-y-16">
@@ -79,11 +79,11 @@ const Projects = () => {
         ))}
       </div>
 
-      <hr className="border-slate-200 my-8 sm:my-12 md:my-16"/>
+      <hr className="border-slate-200 my-8 sm:my-12 md:my-16" />
 
       <CTA />
       <div className="mt-3 sm:mt-4">
-      <SocialLinks className="justify-center" />
+        <SocialLinks className="justify-center" />
       </div>
     </section>
   )

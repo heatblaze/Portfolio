@@ -16,8 +16,10 @@ const About = () => {
           </span>
         </h1>
         <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">
-          I'm a B.Tech Computer Science student specializing in Cybersecurity at MIT Bengaluru. I've led teams as Vice Fest Head, and GDSC Treasurer, and I've built real-time apps and quantum ML tools. I enjoy solving complex problems with secure, creative, and data-backed solutions. I'm inclined learning and working towards <span className="font-semibold">Cybersecurity, Full-Stack, Data Analyst, Software Engineering domains.</span></p>
-        <h3 className="text-base sm:text-lg font-bold">My Skills</h3>
+          I'm a final-year CS undergrad at MIT Bengaluru building at the intersection of
+          AI and full-stack. I've shipped ML pipelines, built real-time apps, and explored
+          everything from operating systems to legal AI tools — all while leading teams across technical and organizational roles. I'm looking for work that's technically deep and ships to production — whether that's in <span className="font-semibold"> AI, Full-Stack, Data Analytics, or Software Engineering.</span></p>
+        <h3 className="text-base sm:text-lg font-bold">My Stack</h3>
         <div className="mt-8 sm:mt-12 md:mt-16 grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
           {skills.map((skill) => (
             <div
@@ -41,9 +43,9 @@ const About = () => {
         </div>
         <div className="py-8 sm:py-12 md:py-16">
           <h3 className="text-base sm:text-lg font-bold">Work Experience</h3>
-          <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">
+          {/* <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">
             Blending leadership with hands-on engineering experience across real-world projects.
-          </p>
+          </p> */}
         </div>
         <div className="mt-8 sm:mt-12">
           <VerticalTimeline layout="2-columns">
@@ -53,7 +55,7 @@ const About = () => {
                 date={experience.date}
                 icon={
                   <div className="flex justify-center items-center w-full h-full">
-                    <img 
+                    <img
                       src={experience.icon}
                       alt={experience.company_name}
                       className="w-[60%] h-[60%] object-contain"
@@ -73,7 +75,7 @@ const About = () => {
                   <h3 className="text-black text-lg sm:text-xl font-semibold">
                     {experience.title}
                   </h3>
-                  <p className="text-gray-700 font-medium text-sm sm:text-base" style={{margin:0}}>
+                  <p className="text-gray-700 font-medium text-sm sm:text-base" style={{ margin: 0 }}>
                     {experience.company_name}
                   </p>
                 </div>
