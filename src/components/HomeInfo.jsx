@@ -21,7 +21,7 @@ const renderContent = {
     <h1 className="mb-4 text-center bg-blue-500 py-3 sm:py-4 px-4 sm:px-6 md:px-8 text-white mx-4 sm:mx-5 rounded-xl shadow-lg text-sm sm:text-base max-w-sm mx-auto">
       Hi, I am <span className="font-semibold">Aditya</span>👋
       <br />
-      From an OS from scratch to ML pipelines and legal AI tools — I spend my time actually making things. Final-year CS undergrad. Open to SDE and AI Engineer roles for 2026.
+      Software Engineer at Varkson, building intelligent systems, scalable applications and AI-driven solutions. From autonomous AI agents to full-stack applications I turn ideas into technology.
     </h1>
   ),
   2: (
