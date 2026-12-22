@@ -60,10 +60,10 @@ const Contact = () => {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8 md:gap-10">
         {/* Left: Form and heading */}
         <div className="w-full lg:w-1/2">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-sans mb-6 sm:mb-8">Open to Work — Say Hello</h1>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold font-sans mb-6 sm:mb-8">Let's Connect</h1>
           <form className="w-full max-w-xl flex flex-col gap-5 sm:gap-6 md:gap-7" onSubmit={handleSubmit} autoComplete="off">
             <p className="text-gray-600 mb-2 text-sm sm:text-base">
-              I'm actively looking for SDE and AI Engineer roles for 2026. Feel free to reach out via this page or my socials.
+              I'm always open to meaningful conversations, exciting opportunities and innovative collaborations in technology. Whether it's about software engineering, AI, or simply exchanging ideas, feel free to reach out via this page or my socials.
             </p>
             <label className="text-black-500 font-semibold">
               Name
