@@ -26,21 +26,21 @@ const renderContent = {
   ),
   2: (
     <InfoBox
-      text="CS undergrad. Builder. Open to what's next. Learn more about who I am and what I've done."
+      text="Software Engineer. AI Enthusiast. Builder. Discover my journey, professional experience and the technology I build."
       link="/about"
       btnText="Learn more"
     />
   ),
   3: (
     <InfoBox
-      text="Done a handful of projects. Curious to check them out?"
+      text="From autonomous AI agents to full-stack applications, I turn ideas into working solutions. Explore what I've built."
       link="/projects"
       btnText="Visit my projects"
     />
   ),
   4: (
     <InfoBox
-      text="Open to SDE and AI Engineer roles for 2026. Let's talk opportunities."
+      text="Open to meaningful conversations, innovative collaborations and exciting opportunities in software engineering and AI."
       link="/contact"
       btnText="Let's talk"
     />
