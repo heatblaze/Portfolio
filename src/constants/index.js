@@ -49,6 +49,7 @@ import malware from '../assets/images/malware.png';
 import ibm from '../assets/icons/ibm.jpg'
 import vaishnav from '../assets/images/vaishnav.png'
 import beatroute from '../assets/images/beatroute.png'
+import varkson from '../assets/images/varkson.png'
 
 export const skills = [
     {
@@ -175,6 +176,18 @@ export const skills = [
 ];
 
 export const experiences = [
+    {
+        title: "Software Engineer",
+        company_name: "Varkson Consulting Solutions Pvt. Ltd",
+        icon: varkson,
+        iconBg: "#ffffff",
+        date: "Dec 2026 - Present",
+        points: [
+            "Developing enterprise applications using React, TypeScript, Microsoft Power Platform and Dataverse.",
+            "Implementing application performance optimizations through lazy loading, caching and efficient data retrieval.",
+            "Working on business process automation and cross-departmental workflows.",
+        ],
+    },
     {
         title: "AI & ML Intern",
         company_name: "BeatRoute Pvt. Ltd.",
