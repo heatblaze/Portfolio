@@ -16,9 +16,7 @@ const About = () => {
           </span>
         </h1>
         <p className="text-gray-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">
-          I'm a final-year CS undergrad at MIT Bengaluru building at the intersection of
-          AI and full-stack. I've shipped ML pipelines, built real-time apps, and explored
-          everything from operating systems to legal AI tools — all while leading teams across technical and organizational roles. I'm looking for work that's technically deep and ships to production — whether that's in <span className="font-semibold"> AI, Full-Stack, Data Analytics, or Software Engineering.</span></p>
+          I'm a Software Engineer and a Computer Science and Engineering graduate from MIT Bengaluru, building at the intersection of artificial intelligence and full-stack development. My experience spans autonomous AI agents, machine learning pipelines, real-time applications, enterprise workflow automation and software performance optimization, complemented by leadership across technical and organizational roles. Driven by curiosity and continuous learning, I'm passionate about solving complex problems and building intelligent, scalable and impactful solutions across <span className="font-semibold"> AI, Full-Stack, Data Analytics and Software Engineering.</span></p>
         <h3 className="text-base sm:text-lg font-bold">My Stack</h3>
         <div className="mt-8 sm:mt-12 md:mt-16 grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
           {skills.map((skill) => (
