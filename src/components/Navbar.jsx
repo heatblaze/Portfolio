@@ -26,7 +26,7 @@ const Navbar = () => (
           Projects
         </NavLink>
         <a
-          href="https://drive.google.com/file/d/11do1K9WLK5VZrW_ROwxs3ofHJIGAf96N/view?usp=sharing"
+          href="https://drive.google.com/file/d/1PvVfSMrwl_t8Z46Xm1-Sb02STXi__kQi/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-900 hover:text-blue-600 transition-colors"
